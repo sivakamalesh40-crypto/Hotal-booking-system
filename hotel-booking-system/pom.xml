@@ -7,7 +7,6 @@
     <groupId>com.hotelbooking</groupId>
     <artifactId>hotel-booking-system</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <packaging>war</packaging> <!-- CHANGED: was jar (default), now war -->
     <name>hotel-booking-system</name>
     <description>Full Stack Hotel Booking System using Spring Boot, Thymeleaf, and Spring Security</description>
 
@@ -64,14 +63,6 @@
             <scope>runtime</scope>
             <optional>true</optional>
         </dependency>
-
-        <!-- ADDED: Tomcat provided (required for WAR deployment) -->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-tomcat</artifactId>
-            <scope>provided</scope>
-        </dependency>
-
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
