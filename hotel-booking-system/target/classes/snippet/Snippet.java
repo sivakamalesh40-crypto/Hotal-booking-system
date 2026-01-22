@@ -1,0 +1,44 @@
+package snippet;
+
+public class Snippet {
+	# ===============================
+	# SERVER CONFIGURATION
+	# ===============================
+	server.port=8080
+	
+	# ===============================
+	# DATABASE CONFIGURATION (MySQL)
+	# ===============================
+	spring.datasource.url=jdbc:mysql://localhost:3306/hotel_db?useSSL=false&serverTimezone=UTC
+	spring.datasource.username=root
+	spring.datasource.password=1234
+	spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+	
+	# ===============================
+	# JPA / HIBERNATE CONFIGURATION
+	# ===============================
+	spring.jpa.database-platform=org.hibernate.dialect.MySQL8Dialect
+	spring.jpa.hibernate.ddl-auto=update
+	spring.jpa.show-sql=true
+	spring.jpa.properties.hibernate.format_sql=true
+	
+	# ===============================
+	# THYMELEAF CONFIGURATION
+	# ===============================
+	spring.thymeleaf.cache=false
+	spring.thymeleaf.prefix=classpath:/templates/
+	spring.thymeleaf.suffix=.html
+	
+	# ===============================
+	# LOGGING
+	# ===============================
+	logging.level.org.hibernate.SQL=DEBUG
+	logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
+	
+	# ===============================
+	# SESSION CONFIGURATION
+	# ===============================
+	server.servlet.session.timeout=30m
+	
+}
+
